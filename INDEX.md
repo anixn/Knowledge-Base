@@ -93,10 +93,10 @@ The question that matters for this programme is not "which model is best" but
 
 ## Where to start
 
-- **Reading now?** `01-Sources/` — start with anything at `read: pass2`, then pick a
+- **Reading now?** `Papers/` — start with anything at `read: pass2`, then pick a
   paper whose PDF is already in Zotero.
-- **What do I believe?** `05-Claims/` — three notes, each with its evidence.
-- **What's missing?** `06-Gaps/` — five notes, four of them still hunts.
+- **What do I believe?** `Notes/` — the `Claim -` notes, each with its evidence.
+- **What's missing?** `Notes/` — the `Gap -` notes, four of them still hunts.
 
 Everything else is reference.
 

@@ -26,7 +26,7 @@ import urllib.request
 from datetime import date
 
 VAULT = os.path.dirname(os.path.abspath(__file__))
-SOURCES = os.path.join(VAULT, "01-Sources")
+SOURCES = os.path.join(VAULT, "Papers")
 API = "http://localhost:23119/api/users/0"
 UA = "hydrology-kb/1.0"
 

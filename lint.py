@@ -26,10 +26,7 @@ import sys
 
 VAULT = os.path.dirname(os.path.abspath(__file__))
 
-FOLDERS = [
-    "00-Inbox", "01-Sources", "02-Models", "03-Parameters",
-    "04-Indices", "05-Claims", "06-Gaps", "07-Synthesis",
-]
+FOLDERS = ["Inbox", "Notes", "Papers"]
 
 LINK_RE = re.compile(r"\[\[([^\]\|#]+)(?:#[^\]\|]*)?(?:\|[^\]]*)?\]\]")
 FENCE_RE = re.compile(r"```.*?```", re.S)

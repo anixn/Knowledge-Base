@@ -15,13 +15,20 @@ Three kinds of note do the work:
 
 | Type | Where | What it holds |
 |---|---|---|
-| **source** | `01-Sources/` | one note per paper, with findings and page numbers |
-| **claim** | `05-Claims/` | something you believe, and what it rests on |
-| **gap** | `06-Gaps/` | something missing, and how you know it's missing |
+| **source** | `Papers/` | one note per paper, with findings and page numbers |
+| **claim** | `Notes/` | something you believe, and what it rests on |
+| **gap** | `Notes/` | something missing, and how you know it's missing |
 
-Everything else — `02-Models/`, `03-Parameters/`, `04-Indices/`, `07-Synthesis/` —
-is reference material. Write in it when you have something to say. It makes no
-demands on you.
+That is the whole structure:
+
+```
+Papers/   one note per paper          (type: source)
+Notes/    everything you write        (claims, gaps, models, indices, synthesis)
+Inbox/    unsorted captures, if you ever use them
+```
+
+Folders don't matter to Obsidian — links are by note name, not path. So nothing
+breaks when a note moves, and nothing here needs maintaining.
 
 ---
 
