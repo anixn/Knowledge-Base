@@ -35,4 +35,4 @@ _Empty. Good._
 
 ## Links
 
-- [[AGENTS]] · [[INDEX]] · [[LINT]]
+- [[AGENTS]] · [[INDEX]]

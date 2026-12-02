@@ -1,13 +1,5 @@
 ---
 type: claim
-statement: "Large-sample LSTM models outperform calibrated conceptual models for daily streamflow in ungauged basins."
-topic: [modelling, computational]
-confidence: low
-n_support: 1
-n_contra: 0
-phase: 0
-status: contested
-last_reviewed: 2026-12-02
 created: 2026-12-02
 ---
 
@@ -20,17 +12,16 @@ ungauged basins.
 
 - [[LSTM rainfall-runoff]] — the large-sample literature reports that regionally trained LSTMs
   beat calibrated conceptual models in ungauged settings; the roster's own summary of
-  Kratzert et al. states that LSTMs trained across hundreds of catchments rival calibrated models.
-  (stance:: supports) (strength:: weak) (locator:: no source ingested — concept note only) (verified:: false)
+  Kratzert et al. states that LSTMs trained across hundreds of catchments rival calibrated
+  models. **No paper read yet — this is a concept note, not evidence.**
 
 ## Assessment
 
 **This claim currently has no source-level evidence in the vault.** It is recorded because it
 is the central contested claim of the modelling branch, and because leaving it out would hide
-the most consequential open question in the programme. Confidence is `low` for that reason, and
-`status: contested` signals that it should not be cited until grounded.
+the most consequential open question in the programme. It should not be cited until grounded.
 
-Three things need to happen before this claim earns a confidence level:
+Three things need to happen before this claim is worth anything:
 
 1. Ingest Kratzert et al. (2019, HESS) and read to pass2.
 2. Ingest at least one counter-position — the argument that conceptual models remain competitive
