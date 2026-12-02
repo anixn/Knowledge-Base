@@ -1,0 +1,4 @@
+.obsidian/
+.obsidian-cache/
+*.tmp
+__pycache__/
