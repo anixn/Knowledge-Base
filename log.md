@@ -1,0 +1,15 @@
+# log
+
+Append-only. The agent writes here, the human never does. Newest at the bottom.
+
+Format: `## [YYYY-MM-DD] operation | subject | what changed`
+Parse with: `grep "^## \[" log.md | tail -5`
+
+Git is the real history; this is the readable timeline.
+
+---
+
+## [2026-12-02] schema | adopted the LLM-wiki pattern | wiki layer is agent-maintained from here
+## [2026-12-02] index | rebuilt | 77 papers, 19 concepts, 3 claims, 5 gaps
+## [2026-12-02] lint | first pass | 75 of 77 papers have no inbound or outbound links
+## [2026-12-02] ingest | Smakhtin 2001 | pass2, 5 findings p.161-162, claim 1-2 located

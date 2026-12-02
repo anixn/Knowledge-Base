@@ -112,10 +112,15 @@ def load_notes():
             p = os.path.join(d, name)
             with open(p, encoding="utf-8") as f:
                 notes.append(Note(p, f.read()))
-    # root-level notes (AGENTS.md, INDEX.md) resolve links but are not policed
-    for name in sorted(os.listdir(VAULT)):
-        if name.endswith(".md"):
-            p = os.path.join(VAULT, name)
+    # root-level notes (AGENTS.md, index files) and outputs/ resolve links but are not policed
+    for folder in (".", "outputs"):
+        d = os.path.join(VAULT, folder)
+        if not os.path.isdir(d):
+            continue
+        for name in sorted(os.listdir(d)):
+            if not name.endswith(".md"):
+                continue
+            p = os.path.join(d, name)
             with open(p, encoding="utf-8") as f:
                 n = Note(p, f.read())
             n.is_root = True
