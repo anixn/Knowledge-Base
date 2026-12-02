@@ -17,21 +17,31 @@ seasons, so a single calibrated value misrepresents low-flow behaviour.
 - [[GR4J]] — the model's single linear routing store produces one recession timescale by
   construction; the GR6J variant adds an exponential store specifically to recover the
   low-flow tail. Structural argument, not empirical evidence.
+- [[Van Loon 2015 - Hydrological drought severity explained by climate and]] — uses one BFI
+  and one recession constant per catchment as fixed descriptors of storage and release, and
+  those single values explain streamflow drought duration across ~50-year records. (p. 5,
+  p. 8) This cuts against the claim's *usefulness* even where the claim is true: if a
+  catchment-mean value works this well at the drought-statistic scale, event-scale
+  variability may matter less than the claim implies.
 
 ## Assessment
 
-**Medium**, held there deliberately. The physics is not controversial: as a catchment drains, the
-dominant flow path shifts from channel/riparian storage to deeper groundwater, so the effective
-drainage timescale must change. What is genuinely contested is **magnitude** — how much of the
-observed variability in fitted k is real process, and how much is estimation noise from short,
-noisy, regulated tails.
+The physics is not controversial: as a catchment drains, the dominant flow path shifts from
+channel/riparian storage to deeper groundwater, so the effective drainage timescale must
+change. What is genuinely contested is **magnitude** — how much of the observed variability
+in fitted k is real process, and how much is estimation noise from short, noisy, regulated
+tails.
 
 That distinction decides whether "non-stationary recession" is a finding or an artefact. A
 paper that separates the two would be a real contribution, and it needs many recession segments
 per catchment, not a handful.
 
-What would make this strong: a multi-catchment study reporting the distribution of k across
-events with uncertainty, and showing that the spread exceeds estimation error.
+**Scope limit, added after Van Loon & Laaha.** The claim is about event-scale k. Their result
+is about catchment-mean k over decades, and they find the catchment mean highly informative.
+Both can be true — the mean can predict drought statistics while the spread still matters
+for any single forecast — but the claim must not be read as "a single k is useless". Stated
+precisely: a single k is a good *descriptor* and a poor *predictor for a given event*. Which
+of those the programme needs is a decision, not a fact.
 
 ## Links
 

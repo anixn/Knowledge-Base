@@ -18,6 +18,12 @@ catchment storage and evaporative demand intervene between rainfall and river fl
   storage, recession and geology, not by rainfall amount alone: recession rates depend
   primarily on aquifer transmissivity and storativity and on distance to the basin divide.
   (p. 161)
+- [[Van Loon 2015 - Hydrological drought severity explained by climate and]] - the
+  propagation is quantified: discharge droughts are fewer and longer than precipitation
+  droughts, 2.2 events per year lasting 35 days against 4.8 events lasting 15 days, because
+  catchment storage pools short meteorological droughts into long streamflow droughts; and
+  streamflow drought duration is governed by storage (BFI), not by rainfall alone.
+  (p. 3, p. 6, p. 7)
 
 ## Assessment
 
@@ -26,13 +32,14 @@ This is held as a belief, not a result, for two reasons, and the distinction mat
 1. The *logic* is close to definitional. SPI is a function of precipitation only; streamflow
    is a function of precipitation, storage, evaporation and withdrawal. No amount of
    empirical evidence can make SPI a hydrological index. That part is not really in doubt.
-2. The *evidence* is thin. Smakhtin is now at pass2 (p. 161) but speaks to storage control of
-   low flow, not to SPI directly; Van Loon is still at pass1 with no PDF. So the claim rests
-   on an argument plus one read review and one unread one.
+2. The *evidence* is thin. Smakhtin is at pass2 (p. 161) but speaks to storage control of
+   low flow, not to SPI directly. Van Loon & Laaha is now at pass2 and gives the quantified
+   propagation (p. 6), but for Austria and by the threshold method, not as an SPI comparison.
+   Van Loon's *Hydrological drought explained* — the note this claim originally rested on —
+   is still at pass1 with no PDF, and remains uncited for that reason.
 
-What would make it strong: confirm the Van Loon propagation statement with a page locator, and
-add one study that shows SPI and streamflow drought diverging in an Indian
-basin.
+What would make it strong: a study that runs SPI and a streamflow drought index on the same
+catchments and reports where they diverge, and one such study for an Indian basin.
 
 The strongest objection: in strongly precipitation-limited, low-storage catchments (thin
 soils, hard rock, fast drainage), SPI may track streamflow drought quite well. If so, the

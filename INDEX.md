@@ -3,7 +3,7 @@
 Catalog of the wiki. **The agent maintains this file** — you read it. It is
 rebuilt on every ingest, so a paper that is not listed here has not been filed.
 
-Built 2026-12-02 · 77 papers (1 read) · 19 concepts · 3 claims · 5 gaps
+Built 2026-12-02 · 77 papers (2 read) · 19 concepts · 3 claims · 5 gaps
 
 ---
 
@@ -79,8 +79,10 @@ Built 2026-12-02 · 77 papers (1 read) · 19 concepts · 3 claims · 5 gaps
 
 - [[Smakhtin 2001 - Low flow hydrology a review]] (2001)
   The standard review of low-flow hydrology as a technical field: what low flow is, why it happens, how it is measured, and how it is estimated where...
+- [[Van Loon 2015 - Hydrological drought severity explained by climate and]] (2015)
+  Which catchment and climate properties make a streamflow drought long, and which make it deep?
 
-### Unread (76)
+### Unread (75)
 
 Stubs from Zotero: metadata and abstract only, no findings. Do not cite them.
 
@@ -143,7 +145,6 @@ Stubs from Zotero: metadata and abstract only, no findings. Do not cite them.
 - [[Urquijo 2017 - A methodology to assess drought management as applied t]] (2017)
 - [[Van Lanen 2013 - Hydrological drought across the world impact of clima]] (2013)
 - [[Van Loon 2015 - Hydrological drought explained]] (2015)
-- [[Van Loon 2015 - Hydrological drought severity explained by climate and]] (2015)
 - [[Vicente-Serrano 2010 - A multiscalar drought index sensitive to global]] (2010)
 - [[Vicente-Serrano 2012 - Performance of Drought Indices for Ecological,]] (2012)
 - [[Vinke 2017 - Climatic risks and impacts in South Asia extremes of wate]] (2017)

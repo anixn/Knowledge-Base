@@ -18,6 +18,11 @@ It answers: *what fraction of the water leaving this catchment came from storage
 than from the current event?* High BFI = a catchment that buffers; low BFI = a flashy
 catchment with little groundwater contribution.
 
+In drought work BFI is also used as the catchment's storage descriptor. It turns out to be
+the single best predictor of streamflow **drought duration** in the Austrian dataset, and a
+better predictor than any of its own ingredients — geology, land use, area — individually.
+See [[Van Loon 2015 - Hydrological drought severity explained by climate and]] (p. 8, p. 10).
+
 ## Estimation
 
 - **Digital filters** — the default. Nathan–McMahon (one parameter) and Eckhardt

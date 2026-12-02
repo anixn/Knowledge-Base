@@ -39,6 +39,12 @@ aquifer), so a single value is an average over a curved process.
 This is the parameter that makes or breaks low-flow simulation in every conceptual model
 in this vault. See [[Claim - Recession constant varies between events]].
 
+At the multi-decade scale it behaves well: Van Loon & Laaha
+([[Van Loon 2015 - Hydrological drought severity explained by climate and]]) use BFI
+together with the recession constant as the catchment's storage-and-release descriptor, and
+find that a single value per catchment explains streamflow drought duration across ~50-year
+records. (p. 5, p. 8)
+
 ## Links
 
 - [[Master recession curve]] · [[Baseflow index]] · [[Baseflow filter parameter]]
