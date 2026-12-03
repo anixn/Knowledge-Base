@@ -211,7 +211,38 @@ def collect(paper_key):
     return atts, anns
 
 
-def show(paper_key, title, anns, atts, want_pages, as_markdown):
+def pdffile_annots(path):
+    """Highlights embedded in a PDF file, in Zotero's annotation shape.
+
+    Lets a highlighted copy be ingested without Zotero: the colour is in the
+    annotation, the page is the PDF page, and the text is read off the page.
+    """
+    import pymupdf
+    doc = pymupdf.open(path)
+    out = []
+    for pno in range(doc.page_count):
+        for a in doc[pno].annots() or []:
+            if a.type[1] not in ("Highlight", "Underline", "Squiggly", "StrikeOut"):
+                continue
+            col = a.colors.get("stroke")
+            hexcol = "#%02X%02X%02X" % tuple(int(round(c * 255)) for c in col) if col else None
+            try:
+                txt = a.info.get("content") or ""
+            except Exception:
+                txt = ""
+            if not txt.strip():
+                txt = doc[pno].get_textbox(a.rect)
+            out.append({"data": {
+                "annotationColor": hexcol,
+                "annotationText": txt,
+                "annotationPageLabel": str(pno + 1),
+                "annotationSortIndex": "%05d" % pno,
+                "annotationComment": "",
+            }})
+    return out
+
+
+def show(paper_key, title, anns, atts, want_pages, as_markdown, pdf_path=None):
     groups = {r: [] for r in ORDER}
     for a in anns:
         d = a["data"]
@@ -220,7 +251,8 @@ def show(paper_key, title, anns, atts, want_pages, as_markdown):
     # page mapping: pdf page label -> printed page, when the PDF prints numbers
     offset, note = None, ""
     if want_pages:
-        pdfs = [p for k in atts for p in glob.glob(os.path.join(STORAGE, k, "*.pdf"))]
+        pdfs = [pdf_path] if pdf_path else \
+            [p for k in atts for p in glob.glob(os.path.join(STORAGE, k, "*.pdf"))]
         if pdfs:
             printed = printed_pages(pdfs[0])
             offset = page_offsets(printed)
@@ -289,7 +321,17 @@ def main():
     ap.add_argument("--list", action="store_true", help="papers that have highlights")
     ap.add_argument("--pages", action="store_true", help="resolve journal page numbers from the PDF")
     ap.add_argument("--markdown", action="store_true", help="emit note sections")
+    ap.add_argument("--pdf", help="read highlights embedded in a PDF file instead of Zotero")
     args = ap.parse_args()
+
+    if args.pdf:
+        anns = pdffile_annots(args.pdf)
+        if not anns:
+            print(f"No embedded highlights in {args.pdf}")
+            return 0
+        show("(pdf)", os.path.basename(args.pdf), anns, [], True, args.markdown,
+             pdf_path=args.pdf)
+        return 0
 
     require_zotero()
     if args.list or not (args.paper or args.key):

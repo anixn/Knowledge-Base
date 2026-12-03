@@ -16,7 +16,7 @@ from a part of the paper the note does not yet cover.
 | 2 | **Orange** `#F19837` | Leads (unverified) | 148 | 2 | Drought is therefore a more general phenomenon, and may be characterized by more factors than by just low streamflows. |
 | 3 | **Red** `#FF6666` | Limits | 151 | 5 | The literature which specifically relates to experimental studies of various low-flow generating mechanisms is rather limited. |
 | 4 | **Blue** `#2EA8E5` | Method | 154 | 8 | A FDC is constructed by reassembling the flow time series values in decreasing order of magnitude, assigning flow values to class intervals and counting the number of occurrences (time steps) within each class interval. |
-| 5 | **Red** `#FF6666` | Limits | 156 | 10 | The available observed flow records are normally insufficient for reliable frequency quantification of extreme low-flow events. |
+| 5 | **Red** `#FF6666` | Limits | 156 | 10 | The available observed flow records are normally insufficient for reliable frequency quantification of extreme low-flows events. |
 | 6 | **Blue** `#2EA8E5` | Method | 156 | 10 | LFFC is normally constructed on the basis of a series of annual flow minima (daily or monthly minimum discharges or flow volumes), which are extracted from the available original continuous flow series (one value from every year of record). |
 | 7 | **Green** `#5FB236` | Data and study area | 163 | 17 | The study used the database of low-flow indices calculated from the observed records of more than 200 rivers in South Africa. |
 | 8 | **Purple** `#A28AE5` | Links | 163 | 17 | 7Q10, as an index, of more extreme low-flow conditions was found to be exceeded by 95-99.5% of the time and consequently, better correlated with Q95. |
