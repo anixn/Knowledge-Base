@@ -14,6 +14,7 @@ not listed here has not been filed.
 | look up a term       | [Concepts](#concepts) — indices, models, parameters                                                               |
 | see what I have read | [Papers](#papers) — three, all at `pass2`                                                                         |
 | add a paper          | put the PDF in the **Hydrology-KB** collection in Zotero, highlight in the six colours, then say `ingest <paper>` |
+| forget how it works  | [[CHEATSHEET]] — one page: the six colours, the triggers, the upkeep                                              |
 
 ---
 
