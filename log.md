@@ -17,3 +17,4 @@ Git is the real history; this is the readable timeline.
 ## [2026-12-03] schema | added §4a colour contract | highlight colour is the instruction; zotero_annotations.py reads it
 ## [2026-12-03] ingest | Meira Neto 2020 | pass2 from 28 highlights, 8 findings p.9-10; created Aridity index; touched Baseflow index, claim 2
 ## [2026-12-03] prune | Papers/ | kept 3 read papers (Smakhtin, Van Loon & Laaha, Meira Neto); removed 74 unread stubs; 4 links de-linked to plain text in Aridity index, Claim - Precipitation-only, Gap - Drought termination
+## [2026-12-03] raw | Smakhtin PDF annotated in place | owner authorised editing the Zotero attachment: 9 highlights, six colours, written into EX5X8LIP; Zotero annotation DB unchanged, so `--pdf` is the readable path
