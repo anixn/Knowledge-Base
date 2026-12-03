@@ -66,7 +66,10 @@ person who trusts it.
 
 ## 4. Ingest — the main operation
 
-Triggered by "ingest <paper>", a PDF in `Inbox/`, or a new Zotero item.
+Triggered by "ingest <paper>", "ingest anything new in Hydrology-KB", a PDF in
+`Inbox/`, or a new Zotero item. The `Hydrology-KB` collection is the intake queue: a
+paper is in scope when the owner puts it there, and out of scope when they take it out.
+Removing an item from the collection does not delete the PDF or the Zotero item.
 
 1. **Locate the PDF.** Zotero storage `D:\OneDrive\Reference\storage\<KEY>\`. If there is
    no PDF, say so and stop — a paper without a PDF cannot go past `pass1`.
@@ -106,6 +109,12 @@ Colour is the instruction. The human highlights; the colour says which section i
 - Colours before 2026-12-03 were not used consistently. Do not infer meaning from them.
 - `pageLabel` is the PDF page. Resolve the journal page from the PDF footer before
   writing `(p. N)`; if the PDF prints no page number, the highlight goes to Leads.
+- Highlights reach the note two ways: as Zotero annotations, and as annotations embedded
+  in the PDF. The local API is read-only and sees only the first kind. A PDF highlighted
+  outside Zotero's reader returns nothing from the API; read it with
+  `python zotero_annotations.py --pdf "<path>"`.
+- Painting highlights into a PDF is the one exception to raw being immutable. It needs
+  the owner's explicit say-so for that file, and a backup taken first.
 
 ---
 
@@ -154,7 +163,7 @@ them. `zotero:` is worth keeping because it links back to the PDF.
 
 ## 8. Keeping it small
 
-This vault holds 77 papers and 3 claims. The relational machinery that pays off at 500
+This vault holds 3 papers and 3 claims. The relational machinery that pays off at 500
 claims is overhead at 3. So:
 
 - One paper = one note. Do not create a note per section, per figure, or per dataset.

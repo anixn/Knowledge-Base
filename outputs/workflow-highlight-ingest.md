@@ -1,6 +1,8 @@
 # Workflow: highlight-first ingest
 
-**Status:** proposal. The schema change at the end needs your yes before it goes into `AGENTS.md`.
+**Status:** adopted. §4a of `AGENTS.md` now carries the contract. Two additions since
+this was written: `--pdf` reads highlights embedded in a PDF (the local API cannot see
+those), and painting highlights into a PDF is allowed only with the owner's say-so.
 
 ## What was tested (2026-12-03)
 
