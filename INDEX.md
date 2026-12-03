@@ -3,7 +3,7 @@
 Catalog of the wiki. **The agent maintains this file** — you read it. It is
 rebuilt on every ingest, so a paper that is not listed here has not been filed.
 
-Built 2026-12-02 · 77 papers (2 read) · 19 concepts · 3 claims · 5 gaps
+Built 2026-12-03 · 77 papers (3 read) · 20 concepts · 3 claims · 5 gaps
 
 ---
 
@@ -46,6 +46,7 @@ Built 2026-12-02 · 77 papers (2 read) · 19 concepts · 3 claims · 5 gaps
 ### Indices
 
 - [[7Q10]] — The lowest 7-day average flow expected to occur once in 10 years, on average — a **return-period** statistic, not a percentile.
+- [[Aridity index]] — The ratio of mean-annual PET to mean-annual precipitation, `φ = PET / P` — a property of the background climate, not of a year.
 - [[Flow duration curve percentiles]] — The flow-duration curve (FDC): discharge plotted against exceedance probability, usually on log–log axes.
 - [[Q95]] — The discharge exceeded 95% of the time — the 5th percentile of the flow-duration curve.
 - [[SPEI]] — The Standardized Precipitation–Evapotranspiration Index (Vicente-Serrano et al., 2010).
@@ -81,8 +82,10 @@ Built 2026-12-02 · 77 papers (2 read) · 19 concepts · 3 claims · 5 gaps
   The standard review of low-flow hydrology as a technical field: what low flow is, why it happens, how it is measured, and how it is estimated where...
 - [[Van Loon 2015 - Hydrological drought severity explained by climate and]] (2015)
   Which catchment and climate properties make a streamflow drought long, and which make it deep?
+- [[Meira Neto 2020 - An Aridity Index-Based Formulation of Streamflow Com]] (2020)
+  The aridity index alone predicts 77% of mean-annual direct runoff, 96% of catchment wetting and 89% of baseflow across 378 US catchments.
 
-### Unread (75)
+### Unread (74)
 
 Stubs from Zotero: metadata and abstract only, no findings. Do not cite them.
 
@@ -120,7 +123,6 @@ Stubs from Zotero: metadata and abstract only, no findings. Do not cite them.
 - [[Lu 2005 - A COMPARISON OF SIX POTENTIAL EVAPOTRANSPIRATION METHODS FOR]] (2005)
 - [[Mancosu 2015 - Water scarcity and future challenges for food productio]] (2015)
 - [[McKee 1993 - The relationship of drought frequency and duration to tim]] (1993)
-- [[Meira Neto 2020 - An Aridity Index-Based Formulation of Streamflow Com]] (2020)
 - [[Meresa 2023 - Propagation and Characteristics of Hydrometeorological D]] (2023)
 - [[Mishra 2010 - A review of drought concepts]] (2010)
 - [[Mishra 2011 - Drought modeling - A review]] (2011)
@@ -167,6 +169,7 @@ Stubs from Zotero: metadata and abstract only, no findings. Do not cite them.
 ## Outputs
 
 - [[lint-2026-12-02]] — first health check: 75 of 77 papers unconnected
+- [[workflow-highlight-ingest]] — how highlighting in Zotero becomes a filed note (colour contract, §4a)
 
 ## Synthesis
 

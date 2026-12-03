@@ -14,3 +14,5 @@ Git is the real history; this is the readable timeline.
 ## [2026-12-02] lint | first pass | 75 of 77 papers have no inbound or outbound links
 ## [2026-12-02] ingest | Smakhtin 2001 | pass2, 5 findings p.161-162, claim 1-2 located
 ## [2026-12-02] ingest | Van Loon & Laaha 2015 | pass2, 7 findings p.3-13; touched Baseflow index, Recession constant, claims 1 and 2
+## [2026-12-03] schema | added §4a colour contract | highlight colour is the instruction; zotero_annotations.py reads it
+## [2026-12-03] ingest | Meira Neto 2020 | pass2 from 28 highlights, 8 findings p.9-10; created Aridity index; touched Baseflow index, claim 2

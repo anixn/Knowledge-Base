@@ -71,6 +71,8 @@ Triggered by "ingest <paper>", a PDF in `Inbox/`, or a new Zotero item.
 1. **Locate the PDF.** Zotero storage `D:\OneDrive\Reference\storage\<KEY>\`. If there is
    no PDF, say so and stop — a paper without a PDF cannot go past `pass1`.
 2. **Read it.** Extract the argument, not the abstract. Note the journal page numbers.
+   Read the highlights first (`python zotero_annotations.py "<paper>" --pages`), the PDF
+   only where the highlights are silent. See §4a.
 3. **Write the source note** in `Papers/`: `## What it is`, `## Question it answers`,
    `## Data and study area`, `## Method`, `## Findings`, `## Limits`, `## Links`.
    Leave `## Why it matters to me` empty for the human.
@@ -83,6 +85,27 @@ Triggered by "ingest <paper>", a PDF in `Inbox/`, or a new Zotero item.
 
 If a finding contradicts an existing claim, add it to that claim's `## Evidence` and say
 so in the claim body. Never create a parallel claim to avoid the conflict.
+
+### 4a. The colour contract
+
+Colour is the instruction. The human highlights; the colour says which section it goes in.
+
+| Colour | Role | Lands in | Agent does |
+|---|---|---|---|
+| yellow | finding | `## Findings` | rewrite as a claim with `(p. N)` |
+| green | data | `## Data and study area` | extract dataset, N, period, region |
+| blue | method | `## Method` | extract the procedure |
+| red | limit | `## Limits` | extract caveat; contradictions go to the claim |
+| purple | concept | `Notes/` + `## Links` | update or create the concept note |
+| orange | quote | `## Leads (unverified)` | keep verbatim, no page claim needed |
+| grey / other | skip | — | report as `unmapped`; never guess |
+
+- Zotero's palette drifts (`#ffd400` vs `#ffff00`). Classify by hue, not exact hex.
+- A **comment** on a highlight is the human's voice. Treat it as judgment, not evidence.
+- A highlight is a pointer, not a sentence. Never paste one into `## Findings` unreviewed.
+- Colours before 2026-12-03 were not used consistently. Do not infer meaning from them.
+- `pageLabel` is the PDF page. Resolve the journal page from the PDF footer before
+  writing `(p. N)`; if the PDF prints no page number, the highlight goes to Leads.
 
 ---
 

@@ -39,7 +39,20 @@ Very high, and it propagates: BFI feeds low-flow regionalisation, e-flow rules, 
 any statement of "how much of the dry-season flow is groundwater". A BFI computed with
 default filter parameters is a number, not a measurement.
 
+## Climate control
+
+At the mean-annual timescale the baseflow fraction is largely set by climate: the aridity
+index φ = PET/P explains 89% of between-catchment variance in baseflow across 378 US
+catchments, with no landscape parameter in the formulation.
+([[Meira Neto 2020 - An Aridity Index-Based Formulation of Streamflow Com]], p. 9)
+
+This is contested, not settled. Gnann et al. (2019) concluded the baseflow fraction
+"cannot be modelled as a function of an aridity index alone"; Meira Neto et al. answer
+that the wetting-potential storage limit Gnann invoked did not appear in their 378
+catchments. (p. 10) Read Gnann before citing either side.
+
 ## Links
 
 - [[Baseflow filter parameter]] · [[Recession constant]] · [[Q95]]
 - [[Flow duration curve percentiles]] · [[mHM]]
+- [[Aridity index]] · [[Meira Neto 2020 - An Aridity Index-Based Formulation of Streamflow Com]]

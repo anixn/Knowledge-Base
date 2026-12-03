@@ -24,6 +24,13 @@ catchment storage and evaporative demand intervene between rainfall and river fl
   catchment storage pools short meteorological droughts into long streamflow droughts; and
   streamflow drought duration is governed by storage (BFI), not by rainfall alone.
   (p. 3, p. 6, p. 7)
+- [[Meira Neto 2020 - An Aridity Index-Based Formulation of Streamflow Com]] - moving from
+  precipitation alone to PET/P captures 89% of between-catchment variance in mean-annual
+  baseflow and 77% in direct runoff, across 378 US catchments. A climate index that adds
+  evaporative demand does most of the explanatory work, which is the mechanism this claim
+  asserts. (p. 9)
+  **Scope caveat:** mean-annual fluxes, not droughts. It shows that climate controls
+  baseflow, not that SPI fails to track streamflow drought.
 
 ## Assessment
 
