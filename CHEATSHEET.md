@@ -7,6 +7,16 @@ One page. You highlight, you say a sentence, the vault keeps itself.
 **Colour is the instruction.** You never write "this is a finding" anywhere. You pick a
 colour, and the colour tells me where the sentence goes.
 
+<p>
+<span style="display:inline-block;width:34px;height:16px;border-radius:3px;background:#FFD400;border:1px solid #d9b600;margin-right:5px;"></span>
+<span style="display:inline-block;width:34px;height:16px;border-radius:3px;background:#5FB236;border:1px solid #4e972c;margin-right:5px;"></span>
+<span style="display:inline-block;width:34px;height:16px;border-radius:3px;background:#2EA8E5;border:1px solid #247fb0;margin-right:5px;"></span>
+<span style="display:inline-block;width:34px;height:16px;border-radius:3px;background:#FF6666;border:1px solid #cc5252;margin-right:5px;"></span>
+<span style="display:inline-block;width:34px;height:16px;border-radius:3px;background:#A28AE5;border:1px solid #826eb8;margin-right:5px;"></span>
+<span style="display:inline-block;width:34px;height:16px;border-radius:3px;background:#F19837;border:1px solid #c47a2c;margin-right:5px;"></span>
+<span style="display:inline-block;width:34px;height:16px;border-radius:3px;background:#AAAAAA;border:1px solid #888888;"></span>
+</p>
+
 ## The loop — three steps
 
 1. Put the PDF in the **Hydrology-KB** collection in Zotero.
@@ -18,15 +28,15 @@ nothing you paste is trusted until it has a page number.
 
 ## The colours
 
-| Colour | Means | Ends up in |
-|---|---|---|
-| **Yellow** | The paper's claim or result | `## Findings`, with a page number |
-| **Green** | Dataset, sample size, period, region | `## Data and study area` |
-| **Blue** | How they did it | `## Method` |
-| **Red** | What the paper cannot do, or leaves out | `## Limits` |
-| **Purple** | A term that deserves its own note | a note in `Notes/`, linked from `## Links` |
-| **Orange** | A sentence to keep word for word | `## Leads (unverified)` |
-| **Grey / anything else** | Skip | listed as unmapped, never guessed |
+| | Colour | Means | Ends up in |
+|---|---|---|---|
+| <span style="display:inline-block;width:28px;height:15px;border-radius:3px;background:#FFD400;border:1px solid #d9b600;"></span> | **Yellow** `#FFD400` | The paper's claim or result | `## Findings`, with a page number |
+| <span style="display:inline-block;width:28px;height:15px;border-radius:3px;background:#5FB236;border:1px solid #4e972c;"></span> | **Green** `#5FB236` | Dataset, sample size, period, region | `## Data and study area` |
+| <span style="display:inline-block;width:28px;height:15px;border-radius:3px;background:#2EA8E5;border:1px solid #247fb0;"></span> | **Blue** `#2EA8E5` | How they did it | `## Method` |
+| <span style="display:inline-block;width:28px;height:15px;border-radius:3px;background:#FF6666;border:1px solid #cc5252;"></span> | **Red** `#FF6666` | What the paper cannot do, or leaves out | `## Limits` |
+| <span style="display:inline-block;width:28px;height:15px;border-radius:3px;background:#A28AE5;border:1px solid #826eb8;"></span> | **Purple** `#A28AE5` | A term that deserves its own note | a note in `Notes/`, linked from `## Links` |
+| <span style="display:inline-block;width:28px;height:15px;border-radius:3px;background:#F19837;border:1px solid #c47a2c;"></span> | **Orange** `#F19837` | A sentence to keep word for word | `## Leads (unverified)` |
+| <span style="display:inline-block;width:28px;height:15px;border-radius:3px;background:#AAAAAA;border:1px solid #888888;"></span> | **Grey / anything else** | Skip | listed as unmapped, never guessed |
 
 Wrong colour is not a disaster. I check the text before filing; if the colour and the
 sentence disagree, the sentence wins and I say so.
