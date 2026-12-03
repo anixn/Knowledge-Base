@@ -34,4 +34,4 @@ against onset, and a comparison of natural vs regulated catchments.
 
 - [[SRI]] · [[Recession constant]] · [[Soil moisture storage capacity]]
 - [[Gap - No Indian streamflow-drought climatology]]
-- [[Van Loon 2015 - Hydrological drought explained]]
+- Van Loon (2015), *Hydrological drought explained* — pruned from the vault 2026-12-03

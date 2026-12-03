@@ -10,10 +10,11 @@ catchment storage and evaporative demand intervene between rainfall and river fl
 
 ## Evidence
 
-- [[Van Loon 2015 - Hydrological drought explained]] — a meteorological deficit is
+- Van Loon (2015), *Hydrological drought explained* - a meteorological deficit is
   propagated through catchment storage into streamflow and groundwater deficits, with
   lag and attenuation, so the river signal is not a rescaling of the rainfall signal.
-  **Page not confirmed — this note is still at pass1 and the PDF is not in Zotero.**
+  **Page not confirmed - this note is still at pass1, and the paper was pruned from the
+  vault on 2026-12-03.**
 - [[Smakhtin 2001 - Low flow hydrology a review]] - low-flow behaviour is governed by
   storage, recession and geology, not by rainfall amount alone: recession rates depend
   primarily on aquifer transmissivity and storativity and on distance to the basin divide.
@@ -42,8 +43,8 @@ This is held as a belief, not a result, for two reasons, and the distinction mat
 2. The *evidence* is thin. Smakhtin is at pass2 (p. 161) but speaks to storage control of
    low flow, not to SPI directly. Van Loon & Laaha is now at pass2 and gives the quantified
    propagation (p. 6), but for Austria and by the threshold method, not as an SPI comparison.
-   Van Loon's *Hydrological drought explained* — the note this claim originally rested on —
-   is still at pass1 with no PDF, and remains uncited for that reason.
+   Van Loon's *Hydrological drought explained* - the note this claim originally rested on -
+   was pruned from the vault on 2026-12-03 and remains uncited for that reason.
 
 What would make it strong: a study that runs SPI and a streamflow drought index on the same
 catchments and reports where they diverge, and one such study for an Indian basin.

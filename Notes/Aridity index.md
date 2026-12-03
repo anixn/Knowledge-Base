@@ -36,14 +36,15 @@ et al. answer that directly. (p. 10)
 ## Open
 
 - Is φ a *drought* predictor or only a *mean-state* predictor? Meira Neto is mean-annual
-  only and says nothing about drought. [[Zhang 2023 - Analysis of the Difference between Climate Aridity Index]]
-  argues the two diverge on monthly-to-seasonal scales — abstract only, note is unread,
-  so this is a lead, not a finding.
+  only and says nothing about drought. Zhang et al. (2023) argue the two diverge on
+  monthly-to-seasonal scales — abstract only, and that note was pruned from the vault on
+  2026-12-03, so this is a lead, not a finding.
 - No Indian catchment appears in the 378. Whether φ transfers to monsoon, hard-rock
   catchments is untested here. See [[Gap - No Indian streamflow-drought climatology]].
+- Ramachandran et al. (2015), projected vs observed aridity — pruned from the vault on
+  2026-12-03. Re-add before using it.
 
 ## Links
 
 - [[Baseflow index]] · [[Curve number]] · [[SPEI]]
 - [[Meira Neto 2020 - An Aridity Index-Based Formulation of Streamflow Com]]
-- [[Ramachandran 2015 - Projected and observed aridity and climate change]]

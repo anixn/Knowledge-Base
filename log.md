@@ -16,3 +16,4 @@ Git is the real history; this is the readable timeline.
 ## [2026-12-02] ingest | Van Loon & Laaha 2015 | pass2, 7 findings p.3-13; touched Baseflow index, Recession constant, claims 1 and 2
 ## [2026-12-03] schema | added §4a colour contract | highlight colour is the instruction; zotero_annotations.py reads it
 ## [2026-12-03] ingest | Meira Neto 2020 | pass2 from 28 highlights, 8 findings p.9-10; created Aridity index; touched Baseflow index, claim 2
+## [2026-12-03] prune | Papers/ | kept 3 read papers (Smakhtin, Van Loon & Laaha, Meira Neto); removed 74 unread stubs; 4 links de-linked to plain text in Aridity index, Claim - Precipitation-only, Gap - Drought termination
