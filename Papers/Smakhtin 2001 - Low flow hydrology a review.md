@@ -30,7 +30,9 @@ Covers recession analysis, baseflow separation, flow-duration curves, low-flow
 frequency analysis and regionalisation.
 
 Read to `pass2` on 2026-12-02 from the PDF held in Zotero storage (`EX5X8LIP`).
-Locators are journal pages, not PDF pages (offset +147). Findings below are confined
+Locators are journal pages, not PDF pages (offset +146; PDF page 15 = p. 161).
+Checked against the printed footers, which run 147-186 across the 40 PDF pages — the
+title page carries no printed number. Findings below are confined
 to §4, where they were checked; anything not located there stays under
 `## Leads (unverified)`.
 
